@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looking for classmates: Amrita Vidyalayam, Nallampalayam</title>
+<meta name="description" content="Were you at Amrita Vidyalayam, Nallampalayam, Coimbatore? Kavin is looking for classmates from STD III-D (2013-14) and STD V (2015-16).">
+<meta property="og:title" content="Were you in our class? Amrita Vidyalayam, Nallampalayam">
+<meta property="og:description" content="Looking for classmates from STD III-D (2013-14) and STD V (2015-16). Say hi!">
+<meta property="og:image" content="images/class-2013-14.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="where">Amrita Vidyalayam, Nallampalayam, Coimbatore</p>
+    <h1>Were you in our class? I'm looking for you.</h1>
+    <p class="lead">I'm Kavin. I studied here in STD III-D (2013-14) and STD V (2015-16), and I lost touch with most of my classmates. If you're in these photos, or you know someone who is, please say hi.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://instagram.com/genzy.2k/" target="_blank" rel="noopener">Message me on Instagram</a>
+      <a class="btn" href="mailto:kavindevx@gmail.com?subject=I%20was%20in%20your%20class">Send an email</a>
+      <button class="btn" id="share" type="button">Share this page</button>
+    </div>
+  </div>
+
+  <figure class="print tilt-l">
+    <img src="class-2013-14.png" alt="Class photo of STD III-D, Amrita Vidyalayam Nallampalayam, 2013-14" width="1100" height="520">
+    <figcaption>STD III-D, 2013-14</figcaption>
+  </figure>
+</header>
+
+<main>
+  <section class="names" aria-labelledby="names-h">
+    <h2 id="names-h">Names I'm searching for</h2>
+    <ul>
+      <li>Srinithi</li>
+      <!-- Add more names here, one <li> each -->
+    </ul>
+    <p>Don't see your name? Message me anyway. I may have forgotten it, not you.</p>
+  </section>
+
+  <section class="second" aria-labelledby="g5-h">
+    <figure class="print tilt-r">
+      <img src="images/class-2015-16.jpg" alt="Class photo of STD V, 2015-16" width="1100" height="520" onerror="this.closest('figure').classList.add('missing')">
+      <div class="placeholder">Add your STD V photo as <code>images/class-2015-16.jpg</code></div>
+      <figcaption>STD V, 2015-16</figcaption>
+    </figure>
+    <div>
+      <h2 id="g5-h">Grade 5 is the one I miss most</h2>
+      <p>Recognise yourself, a friend, or a teacher? Tell me who you are and which section you were in. A first name is enough.</p>
+      <p>Know someone who was there? Send them this page. It takes one tap.</p>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <h2 id="how-h">How to reach me</h2>
+    <ol>
+      <li>Send a DM on Instagram or an email.</li>
+      <li>Write your name, section, and the year you left.</li>
+      <li>I'll reply and we can set up a class group.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>Made by Kavin for old classmates.</p>
+</footer>
+
+<script>
+  document.getElementById('share').addEventListener('click', async () => {
+    const data = {
+      title: 'Amrita Vidyalayam Nallampalayam classmates',
+      text: 'Were you in STD III-D (2013-14) or STD V (2015-16)? Kavin is looking for you.',
+      url: location.href
+    };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(location.href); alert('Link copied. Paste it anywhere.'); }
+    } catch (e) {}
+  });
+</script>
+</body>
+</html>
